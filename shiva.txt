@@ -9,3 +9,5 @@ new feature added to this branch
 logout feature is added in it 
 
 working on colour 
+
+changed font style 
