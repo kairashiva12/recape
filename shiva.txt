@@ -7,3 +7,5 @@ third line data added
 new feature added to this branch
 
 logout feature is added in it 
+
+changed font style 
